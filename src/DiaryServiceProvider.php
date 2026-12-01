@@ -109,6 +109,7 @@ class DiaryServiceProvider extends ServiceProvider
              */
             PlatformCore::registerModule([
                 'key'        => 'diary', // Eindeutiger Schlüssel
+                'maturity'   => 'beta',
                 'title'      => 'Diary', // Anzeige-Name
                 'group'      => 'dev',
                 'routing'    => config('diary.routing'),
